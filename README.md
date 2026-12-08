@@ -77,3 +77,6 @@ FastAPI agent (Python, LangGraph) splits the work into **prep / live / post**: f
 ## License
 
 [Apache-2.0](LICENSE). Fork of [ngoanpv/DeepInterview](https://github.com/ngoanpv/DeepInterview) — upstream license and attribution retained; see [NOTICE](NOTICE).
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
